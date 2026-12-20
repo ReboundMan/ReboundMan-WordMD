@@ -1,6 +1,6 @@
 # WordMD weekly feedback — 2026 week 51
 
-_Window: last 7 days (issues created, updated, or closed since `2026-12-07T06:17:22Z`)._
+_Window: last 7 days (issues created, updated, or closed since `2026-12-13T16:16:26Z`)._
 
 _Generated automatically by `.github/workflows/weekly-report.yml`._
 
